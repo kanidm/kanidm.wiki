@@ -1,5 +1,7 @@
 ## Agenda
 
+https://meet.jit.si/KanidmCommunityMeeting
+
 ### Review of the 1.4.0 Release
 
 * PR size
