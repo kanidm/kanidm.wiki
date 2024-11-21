@@ -10,6 +10,7 @@
 ### 1.5.0 Priorities
 
 * Firstyear - OpenSUSE Community Account Needs
+* Firstyear - Rename of unixd module for 3rd party auth needs
 
 ### Other Topics
 
